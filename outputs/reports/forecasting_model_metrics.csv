@@ -1,0 +1,5 @@
+Model,RMSE (ug/m3),MAE (ug/m3),R2_Score,MAPE (%)
+Ridge Regressor (L2 Linear),2.34,1.39,0.9974,1.85
+HistGradientBoosting Regressor,2.5,1.59,0.997,2.57
+Random Forest Regressor,2.67,1.72,0.9966,2.22
+Persistence Baseline (y_t+1 = y_t),3.14,1.75,0.9953,1.94
