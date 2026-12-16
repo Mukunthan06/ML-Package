@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Jehanabad,"East Gandhi Maidan, Jehanabad-BSPCB",16-12-2026 23:00:00,25.203095,84.990592,OZONE,0,39,9
+India,Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",16-12-2026 23:00:00,25.560083,87.553265,PM2.5,60,213,118
+India,Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",16-12-2026 23:00:00,25.560083,87.553265,CO,65,92,82
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",16-12-2026 23:00:00,26.0881305,87.93840336,NO2,7,8,8
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",16-12-2026 23:00:00,25.149489,86.092345,NH3,2,19,7
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",16-12-2026 23:00:00,25.149489,86.092345,CO,1,162,49
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",16-12-2026 23:00:00,26.336563,86.073658,PM10,93,500,261
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",16-12-2026 23:00:00,26.336563,86.073658,NO2,1,2,1
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",16-12-2026 23:00:00,26.336563,86.073658,NH3,0,12,5
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",16-12-2026 23:00:00,26.336563,86.073658,SO2,4,11,6
