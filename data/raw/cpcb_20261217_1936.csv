@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",18-12-2026 00:00:00,25.610369,85.132568,PM10,NA,NA,NA
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",18-12-2026 00:00:00,25.610369,85.132568,NH3,NA,NA,NA
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",18-12-2026 00:00:00,25.610369,85.132568,SO2,36,54,52
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",18-12-2026 00:00:00,25.366336,87.117468,PM2.5,37,364,170
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",18-12-2026 00:00:00,25.366336,87.117468,OZONE,6,7,6
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",18-12-2026 00:00:00,25.3279034,83.6062017,PM2.5,84,323,178
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",18-12-2026 00:00:00,25.3279034,83.6062017,CO,48,86,70
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",18-12-2026 00:00:00,25.892357,86.590325,PM10,105,345,185
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",18-12-2026 00:00:00,25.859655,85.77944,PM10,37,189,86
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",18-12-2026 00:00:00,24.952822,84.002396,PM2.5,56,200,99
