@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",17-12-2026 11:00:00,17.696098,83.27331,SO2,44,47,46
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",17-12-2026 11:00:00,17.696098,83.27331,OZONE,1,6,2
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",17-12-2026 11:00:00,17.72,83.3,PM2.5,129,300,170
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",17-12-2026 11:00:00,17.72,83.3,NO2,20,123,42
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",17-12-2026 11:00:00,17.744546,83.300458,PM2.5,93,197,112
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",17-12-2026 11:00:00,17.744546,83.300458,PM10,NA,NA,NA
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",17-12-2026 11:00:00,16.5150833,80.5181667,NH3,4,6,5
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",17-12-2026 11:00:00,14.675886,77.593027,SO2,12,20,15
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",17-12-2026 11:00:00,13.20488,79.097889,PM10,48,86,65
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",17-12-2026 11:00:00,16.711754,81.092095,NO2,21,34,28
