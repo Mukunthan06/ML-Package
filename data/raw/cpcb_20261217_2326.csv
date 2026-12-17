@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Bihar Sharif,"D M Colony, Bihar Sharif - BSPCB",18-12-2026 04:00:00,25.204762,85.51496,CO,5,7,6
+India,Bihar,Bihar Sharif,"D M Colony, Bihar Sharif - BSPCB",18-12-2026 04:00:00,25.204762,85.51496,OZONE,2,2,2
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",18-12-2026 04:00:00,25.56752,83.966379,PM10,NA,NA,NA
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",18-12-2026 04:00:00,25.56752,83.966379,NO2,7,10,9
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",18-12-2026 04:00:00,25.7808257,84.7446768,SO2,19,20,20
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",18-12-2026 04:00:00,25.7808257,84.7446768,CO,13,17,14
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",18-12-2026 04:00:00,26.112777,85.902825,PM10,51,138,110
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",18-12-2026 04:00:00,26.112777,85.902825,SO2,2,18,7
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",18-12-2026 04:00:00,24.762518,84.982348,SO2,11,14,13
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",18-12-2026 04:00:00,16.5150833,80.5181667,SO2,NA,NA,NA
