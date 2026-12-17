@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Jamui,"DFO Office Campus , Jamui - BSPCB",17-12-2026 05:00:00,24.929349,86.230977,OZONE,4,12,8
+India,Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",17-12-2026 05:00:00,25.560083,87.553265,PM10,61,140,103
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",17-12-2026 05:00:00,26.0881305,87.93840336,CO,41,41,41
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",17-12-2026 05:00:00,25.149489,86.092345,NH3,2,19,7
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",17-12-2026 05:00:00,26.336563,86.073658,SO2,4,11,6
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",17-12-2026 05:00:00,27.308328,84.531742,CO,31,33,32
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",17-12-2026 05:00:00,26.63086,84.90051,PM2.5,63,290,139
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",17-12-2026 05:00:00,25.376776,86.471523,NO2,13,20,16
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",17-12-2026 05:00:00,25.376776,86.471523,SO2,45,51,47
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",17-12-2026 05:00:00,26.11442,85.39813,PM10,90,133,110
