@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",17-12-2026 19:00:00,26.0881305,87.93840336,PM2.5,62,133,99
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",17-12-2026 19:00:00,26.0881305,87.93840336,NO2,7,8,8
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",17-12-2026 19:00:00,26.0881305,87.93840336,NH3,3,3,3
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",17-12-2026 19:00:00,25.149489,86.092345,PM10,91,489,205
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",17-12-2026 19:00:00,25.149489,86.092345,SO2,2,15,5
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",17-12-2026 19:00:00,25.149489,86.092345,CO,3,78,24
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",17-12-2026 19:00:00,27.308328,84.531742,PM10,52,208,90
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",17-12-2026 19:00:00,27.308328,84.531742,NH3,0,1,1
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",17-12-2026 19:00:00,27.308328,84.531742,OZONE,25,30,28
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",17-12-2026 19:00:00,26.63086,84.90051,NO2,4,6,4
