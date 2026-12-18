@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",18-12-2026 21:00:00,26.146529,87.454184,NO2,12,16,14
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",18-12-2026 21:00:00,26.146529,87.454184,SO2,18,36,28
+India,Bihar,Arrah,"New DM Office, Arrah - BSPCB",18-12-2026 21:00:00,25.5626095,84.663264,PM2.5,140,263,199
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",18-12-2026 21:00:00,24.75746,84.366208,PM2.5,71,312,163
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",18-12-2026 21:00:00,24.75746,84.366208,NH3,2,2,2
+India,Bihar,Banka,"Mallicktola, Banka-BSPCB",18-12-2026 21:00:00,24.884014,86.924091,PM10,128,428,180
+India,Bihar,Banka,"Mallicktola, Banka-BSPCB",18-12-2026 21:00:00,24.884014,86.924091,NH3,0,1,1
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",18-12-2026 21:00:00,25.42742023,86.13886079,CO,49,108,74
+India,Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",18-12-2026 21:00:00,25.265194,87.012947,PM2.5,83,302,178
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",18-12-2026 21:00:00,25.251013,86.989001,PM2.5,70,307,132
