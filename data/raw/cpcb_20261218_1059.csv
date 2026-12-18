@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",18-12-2026 15:00:00,24.762518,84.982348,SO2,12,19,14
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",18-12-2026 15:00:00,24.7955,84.9994,CO,11,12,12
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",18-12-2026 15:00:00,24.792403,84.992416,PM10,91,261,150
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",18-12-2026 15:00:00,24.792403,84.992416,SO2,44,47,45
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",18-12-2026 15:00:00,24.792403,84.992416,CO,35,35,35
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",18-12-2026 15:00:00,26.4690863,84.4480745,OZONE,6,15,10
+India,Bihar,Jamui,"DFO Office Campus , Jamui - BSPCB",18-12-2026 15:00:00,24.929349,86.230977,SO2,6,13,9
+India,Bihar,Jehanabad,"East Gandhi Maidan, Jehanabad-BSPCB",18-12-2026 15:00:00,25.203095,84.990592,NH3,3,7,5
+India,Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",18-12-2026 15:00:00,25.560083,87.553265,CO,65,82,74
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",18-12-2026 15:00:00,26.0881305,87.93840336,PM10,72,165,136
