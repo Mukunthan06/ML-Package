@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",19-12-2026 01:00:00,24.792403,84.992416,PM2.5,57,290,125
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",19-12-2026 01:00:00,24.792403,84.992416,OZONE,18,22,20
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",19-12-2026 01:00:00,26.4690863,84.4480745,NO2,30,69,41
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",19-12-2026 01:00:00,26.4690863,84.4480745,SO2,4,7,5
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",19-12-2026 01:00:00,26.4690863,84.4480745,CO,121,134,127
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",19-12-2026 01:00:00,26.4690863,84.4480745,OZONE,0,4,2
+India,Bihar,Hajipur,"Industrial Area, Hajipur - BSPCB",19-12-2026 01:00:00,25.697189,85.2459,PM10,81,110,100
+India,Bihar,Hajipur,"Industrial Area, Hajipur - BSPCB",19-12-2026 01:00:00,25.697189,85.2459,NH3,12,12,12
+India,Bihar,Jamui,"DFO Office Campus , Jamui - BSPCB",19-12-2026 01:00:00,24.929349,86.230977,NH3,3,7,5
+India,Bihar,Jehanabad,"East Gandhi Maidan, Jehanabad-BSPCB",19-12-2026 01:00:00,25.203095,84.990592,PM2.5,50,192,110
