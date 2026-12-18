@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",18-12-2026 09:00:00,24.7955,84.9994,PM2.5,81,314,186
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",18-12-2026 09:00:00,24.7955,84.9994,SO2,7,8,7
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",18-12-2026 09:00:00,24.7955,84.9994,OZONE,27,29,28
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",18-12-2026 09:00:00,24.792403,84.992416,PM10,86,261,149
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",18-12-2026 09:00:00,26.4690863,84.4480745,PM2.5,69,183,108
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",18-12-2026 09:00:00,26.4690863,84.4480745,PM10,67,130,95
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",18-12-2026 09:00:00,26.4690863,84.4480745,NH3,1,1,1
+India,Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",18-12-2026 09:00:00,26.4690863,84.4480745,SO2,3,5,4
+India,Bihar,Hajipur,"Industrial Area, Hajipur - BSPCB",18-12-2026 09:00:00,25.697189,85.2459,PM10,87,117,101
+India,Bihar,Hajipur,"Industrial Area, Hajipur - BSPCB",18-12-2026 09:00:00,25.697189,85.2459,SO2,10,14,12
