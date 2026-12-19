@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 04:00:00,16.5150833,80.5181667,PM10,82,255,132
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 04:00:00,16.5150833,80.5181667,NO2,19,86,43
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",20-12-2026 03:00:00,25.251013,86.989001,NO2,20,22,21
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",20-12-2026 03:00:00,25.251013,86.989001,CO,39,66,55
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",20-12-2026 03:00:00,25.56752,83.966379,PM2.5,83,267,167
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",20-12-2026 03:00:00,25.56752,83.966379,NO2,9,10,10
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",20-12-2026 03:00:00,26.112777,85.902825,PM2.5,77,307,157
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",20-12-2026 03:00:00,26.112777,85.902825,PM10,94,215,131
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",20-12-2026 03:00:00,26.112777,85.902825,SO2,3,16,7
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",20-12-2026 03:00:00,24.762518,84.982348,PM2.5,NA,NA,NA
