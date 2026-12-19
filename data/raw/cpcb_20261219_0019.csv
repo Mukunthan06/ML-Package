@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 05:00:00,18.292191,83.897173,CO,16,27,19
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 05:00:00,13.67,79.35,PM2.5,37,68,52
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 05:00:00,13.67,79.35,NO2,38,81,54
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 05:00:00,13.67,79.35,CO,21,28,24
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 05:00:00,13.67,79.35,OZONE,14,37,30
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 05:00:00,13.20488,79.097889,SO2,14,17,15
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 05:00:00,16.711754,81.092095,NH3,5,8,5
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 05:00:00,16.711754,81.092095,SO2,12,17,14
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 05:00:00,16.711754,81.092095,OZONE,8,22,16
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 05:00:00,16.962488,82.229513,SO2,17,17,17
