@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 21:00:00,16.5150833,80.5181667,PM2.5,40,90,59
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 21:00:00,16.5150833,80.5181667,NO2,19,80,44
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 21:00:00,16.5150833,80.5181667,NH3,4,5,5
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 21:00:00,16.962488,82.229513,PM10,12,226,88
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 21:00:00,16.962488,82.229513,SO2,17,20,17
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 21:00:00,16.962488,82.229513,OZONE,29,52,36
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 21:00:00,13.20488,79.097889,CO,18,22,21
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 21:00:00,13.20488,79.097889,OZONE,36,39,38
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 21:00:00,14.465052,78.824187,PM10,NA,NA,NA
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 21:00:00,14.465052,78.824187,NO2,30,30,30
