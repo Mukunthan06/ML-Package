@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 09:00:00,13.20488,79.097889,NO2,16,18,17
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 09:00:00,16.711754,81.092095,PM10,63,113,94
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 09:00:00,14.675886,77.593027,PM10,71,95,84
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 09:00:00,14.675886,77.593027,NH3,3,8,5
+India,Assam,Guwahati,"LGBI Airport, Guwahati - PCBA",20-12-2026 08:00:00,26.10887,91.589544,PM10,25,84,54
+India,Assam,Guwahati,"LGBI Airport, Guwahati - PCBA",20-12-2026 08:00:00,26.10887,91.589544,SO2,11,15,13
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",20-12-2026 08:00:00,26.2028636,91.70046436,NO2,1,6,3
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",20-12-2026 08:00:00,26.2028636,91.70046436,NH3,1,1,1
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 09:00:00,16.316553,80.413302,OZONE,9,18,13
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 09:00:00,16.316553,80.413302,NO2,17,68,39
