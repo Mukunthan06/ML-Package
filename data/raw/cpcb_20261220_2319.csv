@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 04:00:00,14.675886,77.593027,CO,25,38,32
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 04:00:00,14.675886,77.593027,OZONE,13,25,18
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 04:00:00,13.20488,79.097889,NO2,16,19,17
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 04:00:00,13.20488,79.097889,OZONE,36,38,37
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",21-12-2026 04:00:00,16.711754,81.092095,PM10,63,129,96
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",21-12-2026 04:00:00,15.83411,78.028546,PM2.5,57,93,70
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",21-12-2026 04:00:00,15.83411,78.028546,NH3,5,5,5
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",21-12-2026 04:00:00,16.962488,82.229513,PM2.5,6,316,97
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",21-12-2026 04:00:00,16.962488,82.229513,PM10,8,264,96
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 04:00:00,13.20488,79.097889,SO2,15,16,15
