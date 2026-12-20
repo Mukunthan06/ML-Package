@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 20:00:00,16.5150833,80.5181667,OZONE,39,59,52
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 20:00:00,14.675886,77.593027,PM10,72,95,83
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 20:00:00,16.711754,81.092095,OZONE,34,59,48
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 20:00:00,16.316553,80.413302,PM2.5,56,210,89
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",20-12-2026 20:00:00,15.83411,78.028546,PM2.5,57,93,69
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",20-12-2026 20:00:00,15.83411,78.028546,PM10,57,90,68
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",20-12-2026 20:00:00,15.83411,78.028546,SO2,15,17,16
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 20:00:00,14.675886,77.593027,SO2,14,23,17
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 20:00:00,14.675886,77.593027,OZONE,22,60,44
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",20-12-2026 20:00:00,16.186555,81.13219,SO2,12,18,13
