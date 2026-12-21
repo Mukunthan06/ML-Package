@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",21-12-2026 09:00:00,15.83411,78.028546,OZONE,31,43,38
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",21-12-2026 09:00:00,16.186555,81.13219,PM10,75,120,94
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",21-12-2026 09:00:00,16.962488,82.229513,PM2.5,6,284,67
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",21-12-2026 09:00:00,16.962488,82.229513,PM10,8,214,75
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",21-12-2026 09:00:00,16.962488,82.229513,SO2,17,23,19
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 09:00:00,16.5150833,80.5181667,CO,25,37,31
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 09:00:00,14.675886,77.593027,NO2,18,33,24
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",21-12-2026 09:00:00,16.316553,80.413302,OZONE,9,18,13
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",21-12-2026 09:00:00,15.83411,78.028546,PM2.5,57,93,70
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",21-12-2026 09:00:00,16.316553,80.413302,NH3,6,12,8
