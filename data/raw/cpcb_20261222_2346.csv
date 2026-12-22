@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",23-12-2026 04:00:00,26.349082,92.68449,NH3,4,4,4
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",23-12-2026 04:00:00,26.349082,92.68449,CO,21,28,24
+India,Assam,Nalbari,"Bata Chowk, Nalbari - PCBA",23-12-2026 04:00:00,26.446912,91.439057,PM10,41,93,66
+India,Assam,Nalbari,"Bata Chowk, Nalbari - PCBA",23-12-2026 04:00:00,26.446912,91.439057,NO2,14,16,15
+India,Assam,Nalbari,"Bata Chowk, Nalbari - PCBA",23-12-2026 04:00:00,26.446912,91.439057,CO,20,22,22
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",23-12-2026 04:00:00,24.82827,92.79525,PM10,1,99,61
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",23-12-2026 04:00:00,24.82827,92.79525,NO2,13,79,32
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",23-12-2026 04:00:00,24.82827,92.79525,CO,9,32,19
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",23-12-2026 04:00:00,26.146529,87.454184,PM2.5,82,410,232
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",23-12-2026 04:00:00,26.146529,87.454184,CO,23,29,27
