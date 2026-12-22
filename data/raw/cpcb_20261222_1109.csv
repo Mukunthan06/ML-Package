@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",22-12-2026 16:00:00,26.0881305,87.93840336,OZONE,31,34,32
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",22-12-2026 16:00:00,25.149489,86.092345,PM10,125,500,257
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",22-12-2026 16:00:00,25.149489,86.092345,CO,9,24,15
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",22-12-2026 16:00:00,25.149489,86.092345,OZONE,2,77,45
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",22-12-2026 16:00:00,26.336563,86.073658,PM2.5,42,393,170
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",22-12-2026 16:00:00,26.336563,86.073658,NO2,1,2,1
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",22-12-2026 16:00:00,26.336563,86.073658,SO2,NA,NA,NA
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",22-12-2026 16:00:00,25.376776,86.471523,PM2.5,67,277,142
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",22-12-2026 16:00:00,25.376776,86.471523,CO,43,51,45
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",22-12-2026 16:00:00,26.1403345,85.3650192,PM10,101,130,114
