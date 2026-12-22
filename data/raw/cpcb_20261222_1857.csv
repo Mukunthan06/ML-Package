@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Assam,Sivasagar,"Girls College, Sivasagar - PCBA",22-12-2026 23:00:00,26.987634,94.636574,NH3,3,13,7
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",22-12-2026 23:00:00,26.146529,87.454184,PM2.5,37,483,215
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",22-12-2026 23:00:00,26.146529,87.454184,NH3,3,4,4
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",22-12-2026 23:00:00,26.146529,87.454184,SO2,7,37,25
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",22-12-2026 23:00:00,26.146529,87.454184,CO,23,32,26
+India,Bihar,Arrah,"New DM Office, Arrah - BSPCB",22-12-2026 23:00:00,25.5626095,84.663264,SO2,5,6,5
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",22-12-2026 23:00:00,24.75746,84.366208,PM10,114,352,189
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",22-12-2026 23:00:00,24.75746,84.366208,CO,2,2,2
+India,Bihar,Banka,"Mallicktola, Banka-BSPCB",22-12-2026 23:00:00,24.884014,86.924091,NH3,0,1,1
+India,Bihar,Banka,"Mallicktola, Banka-BSPCB",22-12-2026 23:00:00,24.884014,86.924091,CO,64,135,109
