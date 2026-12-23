@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",23-12-2026 18:00:00,16.9872867,81.7363176,CO,41,69,52
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",23-12-2026 18:00:00,18.292191,83.897173,PM10,68,156,118
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",23-12-2026 18:00:00,13.67,79.35,PM10,52,83,66
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",23-12-2026 18:00:00,13.615387,79.40923,PM2.5,51,61,55
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",23-12-2026 18:00:00,13.615387,79.40923,PM10,51,61,56
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",23-12-2026 18:00:00,16.536107,80.594233,NO2,21,40,30
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",23-12-2026 18:00:00,16.536107,80.594233,NH3,4,4,4
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",23-12-2026 18:00:00,16.509717,80.612222,PM10,51,78,63
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",23-12-2026 18:00:00,16.554731,80.64911,PM10,55,94,67
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",23-12-2026 18:00:00,16.554731,80.64911,NH3,5,6,5
