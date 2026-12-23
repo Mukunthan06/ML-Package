@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",23-12-2026 10:00:00,25.7808257,84.7446768,PM2.5,90,91,90
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",23-12-2026 10:00:00,25.7808257,84.7446768,SO2,19,20,20
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",23-12-2026 10:00:00,26.112777,85.902825,PM2.5,103,395,264
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",23-12-2026 10:00:00,26.112777,85.902825,CO,NA,NA,NA
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",23-12-2026 10:00:00,26.112777,85.902825,OZONE,2,30,7
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",23-12-2026 10:00:00,24.762518,84.982348,PM10,85,142,114
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",23-12-2026 10:00:00,24.762518,84.982348,SO2,11,19,13
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",23-12-2026 10:00:00,24.762518,84.982348,OZONE,13,30,19
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",23-12-2026 10:00:00,24.7955,84.9994,PM2.5,54,358,175
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",23-12-2026 10:00:00,24.792403,84.992416,PM10,96,373,184
