@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",25-12-2026 02:00:00,16.711754,81.092095,SO2,13,25,20
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",25-12-2026 02:00:00,16.316553,80.413302,NH3,4,17,9
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",25-12-2026 02:00:00,16.316553,80.413302,CO,38,82,64
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",25-12-2026 02:00:00,14.465052,78.824187,NO2,25,25,25
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",25-12-2026 02:00:00,16.962488,82.229513,NH3,1,2,2
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",25-12-2026 02:00:00,15.499868,80.046599,PM2.5,22,146,53
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",25-12-2026 02:00:00,15.499868,80.046599,NO2,12,32,21
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",25-12-2026 02:00:00,16.9872867,81.7363176,NH3,1,2,2
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",25-12-2026 02:00:00,18.292191,83.897173,PM10,62,157,108
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",25-12-2026 02:00:00,16.554731,80.64911,NO2,19,34,26
