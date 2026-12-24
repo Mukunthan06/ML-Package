@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",24-12-2026 20:00:00,26.349082,92.68449,CO,23,26,25
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",24-12-2026 20:00:00,24.82827,92.79525,PM2.5,11,89,45
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",24-12-2026 20:00:00,24.82827,92.79525,NO2,7,30,16
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",24-12-2026 20:00:00,24.82827,92.79525,NH3,1,2,2
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",24-12-2026 20:00:00,24.82827,92.79525,CO,20,26,22
+India,Assam,Sivasagar,"Girls College, Sivasagar - PCBA",24-12-2026 20:00:00,26.987634,94.636574,PM2.5,26,99,61
+India,Assam,Sivasagar,"Girls College, Sivasagar - PCBA",24-12-2026 20:00:00,26.987634,94.636574,NH3,6,12,9
+India,Assam,Sivasagar,"Girls College, Sivasagar - PCBA",24-12-2026 20:00:00,26.987634,94.636574,SO2,6,9,8
+India,Assam,Sivasagar,"Girls College, Sivasagar - PCBA",24-12-2026 20:00:00,26.987634,94.636574,CO,12,39,23
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",24-12-2026 20:00:00,26.146529,87.454184,NH3,4,4,4
