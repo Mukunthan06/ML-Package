@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",25-12-2026 22:00:00,26.146529,87.454184,PM10,1,185,99
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",25-12-2026 22:00:00,26.146529,87.454184,NO2,11,17,14
+India,Bihar,Banka,"Mallicktola, Banka-BSPCB",25-12-2026 22:00:00,24.884014,86.924091,NH3,1,1,1
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",25-12-2026 22:00:00,25.42742023,86.13886079,PM2.5,53,389,186
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",25-12-2026 22:00:00,25.42742023,86.13886079,PM10,80,281,155
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",25-12-2026 22:00:00,25.42742023,86.13886079,CO,9,14,12
+India,Bihar,Bettiah,"Kamalnath Nagar, Bettiah - BSPCB",25-12-2026 22:00:00,26.80365,84.51954,PM10,NA,NA,NA
+India,Bihar,Bettiah,"Kamalnath Nagar, Bettiah - BSPCB",25-12-2026 22:00:00,26.80365,84.51954,CO,52,54,53
+India,Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",25-12-2026 22:00:00,25.265194,87.012947,PM2.5,87,313,193
+India,Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",25-12-2026 22:00:00,25.265194,87.012947,OZONE,8,11,9
