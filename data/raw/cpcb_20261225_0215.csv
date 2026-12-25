@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",25-12-2026 07:00:00,24.75746,84.366208,NH3,2,2,2
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",25-12-2026 07:00:00,24.75746,84.366208,SO2,2,21,11
+India,Bihar,Banka,"Mallicktola, Banka-BSPCB",25-12-2026 07:00:00,24.884014,86.924091,OZONE,NA,NA,NA
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",25-12-2026 07:00:00,25.42742023,86.13886079,NH3,2,3,2
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",25-12-2026 07:00:00,25.42742023,86.13886079,SO2,13,14,14
+India,Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",25-12-2026 07:00:00,25.265194,87.012947,SO2,54,68,61
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",25-12-2026 07:00:00,25.251013,86.989001,PM2.5,130,310,242
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",25-12-2026 07:00:00,25.251013,86.989001,NO2,20,22,21
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",25-12-2026 07:00:00,25.251013,86.989001,SO2,21,23,22
+India,Bihar,Bihar Sharif,"D M Colony, Bihar Sharif - BSPCB",25-12-2026 07:00:00,25.204762,85.51496,PM10,150,500,314
