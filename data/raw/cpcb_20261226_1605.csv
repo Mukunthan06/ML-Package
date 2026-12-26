@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",26-12-2026 21:00:00,16.5150833,80.5181667,NO2,17,83,37
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",26-12-2026 21:00:00,13.20488,79.097889,PM10,46,83,60
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",26-12-2026 21:00:00,13.20488,79.097889,NO2,16,19,17
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",26-12-2026 21:00:00,13.20488,79.097889,CO,18,24,20
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",26-12-2026 21:00:00,16.711754,81.092095,PM2.5,60,92,69
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",26-12-2026 21:00:00,16.711754,81.092095,NH3,4,7,4
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",26-12-2026 21:00:00,16.711754,81.092095,OZONE,31,60,47
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",26-12-2026 21:00:00,16.316553,80.413302,PM2.5,62,221,95
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",26-12-2026 21:00:00,16.316553,80.413302,NH3,5,14,7
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",26-12-2026 21:00:00,14.465052,78.824187,SO2,NA,NA,NA
