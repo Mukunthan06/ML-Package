@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",28-12-2026 04:00:00,13.67,79.35,OZONE,13,24,17
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",28-12-2026 04:00:00,16.509717,80.612222,NO2,33,50,43
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",28-12-2026 04:00:00,16.509717,80.612222,CO,22,37,30
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",28-12-2026 04:00:00,16.554731,80.64911,PM10,66,79,71
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",28-12-2026 04:00:00,16.554731,80.64911,OZONE,11,25,18
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",28-12-2026 04:00:00,17.744546,83.300458,PM10,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",28-12-2026 04:00:00,17.696098,83.27331,NO2,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",28-12-2026 04:00:00,17.696098,83.27331,OZONE,1,2,2
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",28-12-2026 04:00:00,17.717901,83.317924,SO2,28,28,28
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",28-12-2026 04:00:00,17.717901,83.317924,CO,NA,NA,NA
