@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",27-12-2026 19:00:00,25.251013,86.989001,CO,44,78,59
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",27-12-2026 19:00:00,25.56752,83.966379,NO2,9,10,9
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",27-12-2026 19:00:00,25.56752,83.966379,CO,22,26,24
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",27-12-2026 19:00:00,25.56752,83.966379,OZONE,7,8,7
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",27-12-2026 19:00:00,25.7808257,84.7446768,NO2,2,2,2
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",27-12-2026 19:00:00,25.7808257,84.7446768,SO2,19,20,20
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",27-12-2026 19:00:00,26.112777,85.902825,NO2,17,51,29
+India,Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",27-12-2026 19:00:00,26.112777,85.902825,CO,5,78,31
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",27-12-2026 19:00:00,24.762518,84.982348,CO,68,91,80
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",27-12-2026 19:00:00,24.792403,84.992416,PM2.5,85,257,138
