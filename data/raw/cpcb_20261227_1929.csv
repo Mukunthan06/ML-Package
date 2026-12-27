@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",28-12-2026 00:00:00,25.149489,86.092345,OZONE,1,14,5
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",28-12-2026 00:00:00,27.308328,84.531742,PM10,10,223,67
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",28-12-2026 00:00:00,26.63086,84.90051,PM2.5,260,423,343
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",28-12-2026 00:00:00,26.63086,84.90051,CO,23,27,25
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",28-12-2026 00:00:00,25.376776,86.471523,NO2,13,19,16
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",28-12-2026 00:00:00,25.376776,86.471523,SO2,42,53,48
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",28-12-2026 00:00:00,26.1403345,85.3650192,OZONE,9,29,21
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",28-12-2026 00:00:00,26.1209,85.3647,PM2.5,150,193,172
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",28-12-2026 00:00:00,26.1209,85.3647,CO,20,41,31
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",28-12-2026 00:00:00,26.11442,85.39813,PM2.5,89,327,231
