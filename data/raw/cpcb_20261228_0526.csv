@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",28-12-2026 10:00:00,16.509717,80.612222,PM10,60,103,76
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",28-12-2026 10:00:00,16.509717,80.612222,NH3,6,10,7
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",28-12-2026 10:00:00,16.509717,80.612222,SO2,13,22,18
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",28-12-2026 10:00:00,16.509717,80.612222,CO,23,46,33
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",28-12-2026 10:00:00,16.554731,80.64911,PM10,64,79,71
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",28-12-2026 10:00:00,17.744546,83.300458,PM2.5,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",28-12-2026 10:00:00,17.744546,83.300458,SO2,103,110,107
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",28-12-2026 10:00:00,17.696098,83.27331,CO,106,106,106
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",28-12-2026 10:00:00,17.72,83.3,NO2,29,150,72
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",28-12-2026 10:00:00,17.72,83.3,SO2,2,23,9
