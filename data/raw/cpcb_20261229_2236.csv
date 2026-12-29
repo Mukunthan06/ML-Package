@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",30-12-2026 03:00:00,17.744546,83.300458,NO2,13,16,14
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",30-12-2026 03:00:00,17.744546,83.300458,NH3,0,1,0
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",30-12-2026 03:00:00,17.744546,83.300458,SO2,111,114,112
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",30-12-2026 03:00:00,17.72,83.3,PM2.5,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",30-12-2026 03:00:00,17.72,83.3,NH3,3,3,3
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",30-12-2026 03:00:00,17.72,83.3,SO2,3,15,9
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",30-12-2026 03:00:00,17.696098,83.27331,CO,102,103,102
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",30-12-2026 03:00:00,26.071318,91.87488,PM2.5,58,334,219
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",30-12-2026 03:00:00,26.071318,91.87488,CO,40,61,53
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",30-12-2026 03:00:00,26.1875,91.744194,NO2,1,2,2
