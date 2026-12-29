@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",29-12-2026 05:00:00,15.83411,78.028546,OZONE,NA,NA,NA
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",29-12-2026 05:00:00,16.186555,81.13219,PM2.5,61,104,79
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",29-12-2026 05:00:00,16.186555,81.13219,PM10,59,118,86
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",29-12-2026 05:00:00,16.186555,81.13219,CO,40,50,43
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",29-12-2026 05:00:00,16.186555,81.13219,OZONE,12,17,14
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",29-12-2026 05:00:00,14.438164,79.966814,PM2.5,48,58,53
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",29-12-2026 05:00:00,16.9872867,81.7363176,PM2.5,21,77,47
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",29-12-2026 05:00:00,16.9872867,81.7363176,PM10,33,104,63
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",29-12-2026 05:00:00,16.9872867,81.7363176,NO2,3,9,6
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",29-12-2026 05:00:00,18.292191,83.897173,NH3,3,4,4
