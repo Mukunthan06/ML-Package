@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",29-12-2026 21:00:00,16.711754,81.092095,SO2,NA,NA,NA
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",29-12-2026 21:00:00,16.316553,80.413302,CO,29,53,40
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",29-12-2026 21:00:00,14.465052,78.824187,PM10,40,44,42
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",29-12-2026 21:00:00,14.465052,78.824187,NO2,25,25,25
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",29-12-2026 21:00:00,16.962488,82.229513,PM10,24,44,31
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",29-12-2026 21:00:00,16.962488,82.229513,NO2,23,68,39
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",29-12-2026 21:00:00,15.83411,78.028546,SO2,12,15,13
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",29-12-2026 21:00:00,15.83411,78.028546,OZONE,9,38,24
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",29-12-2026 21:00:00,14.438164,79.966814,PM2.5,48,79,56
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",29-12-2026 21:00:00,14.438164,79.966814,PM10,49,66,54
