@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",30-12-2026 16:00:00,25.592539,85.227158,SO2,10,10,10
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",30-12-2026 16:00:00,25.599486,85.113666,PM2.5,62,171,125
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",30-12-2026 16:00:00,25.599486,85.113666,SO2,14,15,15
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",30-12-2026 16:00:00,25.596727,85.085624,NH3,7,9,8
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",30-12-2026 16:00:00,25.596727,85.085624,OZONE,24,105,63
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",30-12-2026 16:00:00,25.619651,85.147382,CO,110,111,110
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",30-12-2026 16:00:00,25.610369,85.132568,PM10,NA,NA,NA
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",30-12-2026 16:00:00,25.610369,85.132568,CO,41,65,56
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",30-12-2026 16:00:00,25.586562,85.043586,OZONE,5,12,8
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",30-12-2026 16:00:00,25.366336,87.117468,SO2,20,21,20
