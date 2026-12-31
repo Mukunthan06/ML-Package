@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",31-12-2026 21:00:00,26.071318,91.87488,OZONE,13,26,17
+India,Assam,Guwahati,"LGBI Airport, Guwahati - PCBA",31-12-2026 21:00:00,26.10887,91.589544,NO2,13,15,14
+India,Assam,Guwahati,"LGBI Airport, Guwahati - PCBA",31-12-2026 21:00:00,26.10887,91.589544,NH3,3,4,4
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",31-12-2026 21:00:00,26.1875,91.744194,CO,18,106,48
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",31-12-2026 21:00:00,26.2028636,91.70046436,NO2,1,6,3
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",31-12-2026 21:00:00,26.2028636,91.70046436,NH3,1,1,1
+India,Assam,Guwahati,"Railway Colony, Guwahati - PCBA",31-12-2026 21:00:00,26.181742,91.78063,PM2.5,64,250,148
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",31-12-2026 21:00:00,26.349082,92.68449,PM10,43,91,70
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",31-12-2026 21:00:00,26.349082,92.68449,NO2,1,1,1
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",31-12-2026 21:00:00,26.349082,92.68449,NH3,4,4,4
