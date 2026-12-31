@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",01-01-2027 03:00:00,18.292191,83.897173,PM2.5,70,352,181
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",01-01-2027 03:00:00,18.292191,83.897173,NO2,25,90,33
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",01-01-2027 03:00:00,13.67,79.35,SO2,2,15,7
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",01-01-2027 03:00:00,13.615387,79.40923,SO2,13,16,14
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",01-01-2027 03:00:00,13.615387,79.40923,CO,29,34,32
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",01-01-2027 03:00:00,16.509717,80.612222,PM2.5,45,154,90
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",01-01-2027 03:00:00,16.509717,80.612222,NH3,2,10,7
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",01-01-2027 03:00:00,16.509717,80.612222,SO2,9,18,14
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",01-01-2027 03:00:00,16.536107,80.594233,PM10,32,122,85
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",01-01-2027 03:00:00,14.438164,79.966814,SO2,7,16,12
