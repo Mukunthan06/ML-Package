@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",01-01-2027 08:00:00,25.560083,87.553265,CO,60,68,64
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",01-01-2027 08:00:00,26.0881305,87.93840336,PM2.5,88,213,128
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",01-01-2027 08:00:00,26.0881305,87.93840336,PM10,89,126,104
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",01-01-2027 08:00:00,26.0881305,87.93840336,CO,38,42,40
+India,Bihar,Kiul,"Forest Office , Kiul - BSPCB",01-01-2027 08:00:00,25.149489,86.092345,OZONE,2,22,10
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",01-01-2027 08:00:00,26.336563,86.073658,PM2.5,52,196,114
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",01-01-2027 08:00:00,26.336563,86.073658,PM10,86,198,145
+India,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",01-01-2027 08:00:00,26.336563,86.073658,OZONE,70,73,72
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",01-01-2027 08:00:00,27.308328,84.531742,OZONE,27,29,28
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",01-01-2027 08:00:00,26.63086,84.90051,PM2.5,82,301,164
