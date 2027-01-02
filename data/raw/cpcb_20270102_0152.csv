@@ -1,0 +1,11 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Bihar,Arrah,"New DM Office, Arrah - BSPCB",02-01-2027 06:00:00,25.5626095,84.663264,OZONE,5,9,7
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",02-01-2027 06:00:00,24.75746,84.366208,NO2,7,8,7
+India,Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",02-01-2027 06:00:00,24.75746,84.366208,CO,1,1,1
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",02-01-2027 06:00:00,25.42742023,86.13886079,NO2,5,13,9
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",02-01-2027 06:00:00,25.42742023,86.13886079,NH3,2,3,3
+India,Bihar,Bettiah,"Kamalnath Nagar, Bettiah - BSPCB",02-01-2027 06:00:00,26.80365,84.51954,NO2,26,28,27
+India,Bihar,Bettiah,"Kamalnath Nagar, Bettiah - BSPCB",02-01-2027 06:00:00,26.80365,84.51954,OZONE,15,16,16
+India,Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",02-01-2027 06:00:00,25.265194,87.012947,SO2,0,17,11
+India,Bihar,Bihar Sharif,"D M Colony, Bihar Sharif - BSPCB",02-01-2027 06:00:00,25.204762,85.51496,NH3,3,3,3
+India,Bihar,Buxar,"Charitra Van, Buxar - BSPCB",02-01-2027 06:00:00,25.56752,83.966379,PM10,17,78,44
